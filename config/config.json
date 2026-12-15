@@ -3,7 +3,7 @@
         "http://epg.51zmt.top:8000/e.xml.gz",
         "http://epg.51zmt.top:8000/e1.xml.gz",
         "https://epg.mb6.top/heiptv.xml",
-        "https://e.erw.cc/all.xml.gz",
+        "https://raw.githubusercontent.com/kuke31/xmlgz/main/all.xml.gz",
         "https://github.com/mytv-android/myEPG/raw/refs/heads/master/output/epg.gz"
     ],
     "days_to_keep": 7,
