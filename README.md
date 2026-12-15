@@ -64,7 +64,7 @@ https://iptv.zsdc.eu.org
 
 ## 📄 许可证
 
-请查看 [LICENSE](LICENSE) 文件了解详情。
+可随意使用，商业软件请在产品终端标明来源（https://epg.zsdc.eu.org/）。
 
 ## Star History
 
